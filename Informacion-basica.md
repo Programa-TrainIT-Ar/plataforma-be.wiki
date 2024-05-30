@@ -1,3 +1,8 @@
+## Informacion adicional
+
+Para mayor informacion accede a: 
+[Extended Wiki](https://github.com/Programa-TrainIT-Ar/plataforma-fe/wiki)
+
 ## Base ERM 
 
 El modelo acontinuacion es un ejemplo y base. Se aceptan sugerencias y modificaciones al mismo
